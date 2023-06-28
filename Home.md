@@ -1,1 +1,1 @@
-Welcome to the aupppua wiki!
+aupppua
